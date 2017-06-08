@@ -1,6 +1,6 @@
 ### 1. Why Styled Compoents?
 
-**CSS anarchy** 
+**CSS anarchy**<br />
 As you’ve probably experienced for yourself, this is often a recipe for chaos. And while preprocessors like SASS and LESS add a lot of useful features, they don’t really do much to stop CSS anarchy. That organizational job was left to methodologies like BEM, which — while useful — is entirely optional, and can’t be enforced at the language or tooling level.
 
 **New Wave of CSS** 
