@@ -12,7 +12,24 @@ Import `styled` to apply styled-components to your components.
 ```javascript
 import styled from 'styled-components';
 ```
-If you might want to use other functions such as `keyframes`, `css` and so on.
+You might want to use other functions such as `keyframes`, `css` and so on.
 ```javascript
 import styled, { keyframes } from 'styled-components';
+```
+
+### CSS
+Use css code under annotation of `/* Sytle */`. 
+```javascript
+import styled from 'styled-components';
+
+/* Styled */
+const RewardHeader = styled.div`
+  color: #757575;
+  font-size: 1rem;
+  font-weight: bold;
+`;
+
+export default () => (
+  <RewardHeader>HELLO REWARD!</RewardHeader>
+);
 ```
