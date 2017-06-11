@@ -38,19 +38,25 @@ export default () => (
 Follow the structure writing CSS that enhances code readability for co-workers. Write attributes following below sequence.
 ```javascript
 const CssCodeOrder = styled.div`
- // 1. Layout (display, position...)
+ /* 1. Layout (display, position...) */
   display: flex;
   align-items: center;
 
- // 2. Margin, Padding
+ /* 2. Margin, Padding */
   margin-bottom: 1rem;
   padding: 2rem;
 
- // 3. style attributes
+ /* 3. style attributes */
   height: 300px;
   width: 100%;
   boder: 1px solid #757575;
+  background-color: #eee;
 `;
+
+ /* 4. font attributes */
+  color: #000;
+  font-size: 1rem;
+  line-height: 1.75;
 ```
 
 
