@@ -76,18 +76,36 @@ const Box = styled.div`
 ```
 
 ## Common Components
-If a component would be used over and over, create common component in `components` > `styled` folder. Then import the component applying props on working page like below
+If a component would be used over and over, create common component in `components` > `styled` folder. Then, import the component applying props on working page.
 ```javascript
 import Button from 'components/styled/Button';
 import sui from 'lib/sui';
 
 export default () => (
- <Button primary fluid>
-   <i className={sui('check icon')} /> 
-   저장하기
- </Button>
+  <Button primary fluid>
+    <i className={sui('check icon')} /> 
+    저장하기
+  </Button>
 );
 ```
+
+## Code Style
+We are currently using [JsPrettier](https://packagecontrol.io/packages/JsPrettier). Install Prettier globally using `yarn` and apply to your text editor. Make sure you apply to the code before you commit changes.
+```javascript
+yarn global add prettier
+```
+
+## Used Page
+Throughout all tumblbug site, the pages using styled-components are
+
+```
+├── components                         
+│   ├── FrontPage       # Current home
+│   ├── Header          # Navigation (Discover, MyPage, SiteHeader)
+│   ├── Project         # All components in Project page
+│   └── Projects        # Projects, Category page
+```
+
 
 
 
