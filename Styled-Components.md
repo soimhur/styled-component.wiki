@@ -60,7 +60,24 @@ const CssCodeOrder = styled.div`
 ```
 
 ### Media query
-Tumblbug's deskop point 
+Tumblbug's desktop breakpoint is `1080px`. Build mobile view first, and then consider desktop environment using `min-width` in styles. Here's quick example.
+
+```javascript
+const Box = styled.div`
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+
+  @media (min-width: 1080px) {
+    width: 50%;
+    align-items: center;
+  }
+`;
+```
+
+
+
+
 
 
 
