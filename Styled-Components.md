@@ -96,7 +96,7 @@ yarn global add prettier
 ```
 
 ## Used Page
-Throughout all tumblbug site, the pages using styled-components are
+Throughout all tumblbug site, the pages using styled-components are below (2017.06).
 
 ```
 ├── components                         
@@ -105,10 +105,4 @@ Throughout all tumblbug site, the pages using styled-components are
 │   ├── Project         # All components in Project page
 │   └── Projects        # Projects, Category page
 ```
-
-
-
-
-
-
 
