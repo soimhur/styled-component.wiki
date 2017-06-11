@@ -1,4 +1,4 @@
-Tumblbug's front-end engineers and designers are recently templating components using [Styled-components](https://www.styled-components.com/). It is one of JavaScript-based libraries changing the way you write CSS.
+Tumblbug's front-end engineers and designers are recently templating components using [Styled-components](https://www.styled-components.com/). It is one of JavaScript-based libraries changing the way of writing CSS.
 
 ## Why Styled Components?
 This will seem counter-intuitive for both of designers and engineers, since we are no longer styling components based on their class or HTML element. Instead, we can define styled components that possesses their own encapsulated styles, which means we are **getting rid of CSS classes as an intermediary step** between the component and its styles. This helps handle the CSS complexity.<br />
