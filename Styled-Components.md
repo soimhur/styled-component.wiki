@@ -6,4 +6,8 @@ This will seem counter-intuitive for both of designers and engineers, since you 
 Also, with no-classes philosophy, you're **using of props over classes** when it comes to customizing the behavior of a component. This helps you clean up the React components by keeping all CSS and HTML-driven implementation details.
 
 
-### 2. Rules
+## Writing Components
+### Import Modules
+```javascript
+import styled from 'styled-components';
+```
