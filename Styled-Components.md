@@ -51,12 +51,12 @@ const CssCodeOrder = styled.div`
   width: 100%;
   boder: 1px solid #757575;
   background-color: #eee;
-`;
 
  // 4. font attributes
   color: #000;
   font-size: 1rem;
   line-height: 1.75;
+`;
 ```
 
 
