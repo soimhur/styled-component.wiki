@@ -8,6 +8,11 @@ Also, with no-classes philosophy, you're **using of props over classes** when it
 
 ## Writing Components
 ### Import Modules
+Import `styled` to apply styled-components to your components.
 ```javascript
 import styled from 'styled-components';
+```
+If you might want to use other functions such as `keyframes`, `css` and so on.
+```javascript
+import styled, { keyframes } from 'styled-components';
 ```
