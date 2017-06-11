@@ -6,7 +6,7 @@ This will seem counter-intuitive for both of designers and engineers, since we a
 Also, with no-classes philosophy, we're **using of props over classes** when it comes to customizing the behavior of a component. This helps we clean up the React components by keeping all CSS and HTML-driven implementation details.
 
 
-## Writing Components
+## Styling Components
 ### Import Modules
 Import `styled` to apply styled-components to your components.
 ```javascript
@@ -75,8 +75,19 @@ const Box = styled.div`
 `;
 ```
 
+## Common Components
+If a component would be used over and over, create common component in `components` > `styled` folder. Then import the component applying props on working page like below
+```javascript
+import Button from 'components/styled/Button';
+import sui from 'lib/sui';
 
-
+export default () => (
+ <Button primary fluid>
+   <i className={sui('check icon')} /> 
+   저장하기
+ </Button>
+);
+```
 
 
 
