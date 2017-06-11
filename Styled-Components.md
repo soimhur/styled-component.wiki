@@ -6,6 +6,7 @@ This will seem counter-intuitive for both of designers and engineers, since we a
 Also, with no-classes philosophy, we're **using of props over classes** when it comes to customizing the behavior of a component. This helps we clean up the React components by keeping all CSS and HTML-driven implementation details.
 
 
+
 ## Styling Components
 ### Import Modules
 Import `styled` to apply styled-components to your components.
@@ -16,6 +17,7 @@ You might want to use other functions such as `keyframes`, `css` and so on.
 ```javascript
 import styled, { keyframes } from 'styled-components';
 ```
+
 
 ### CSS
 Write CSS code under annotation of `/* Styled */`.
@@ -59,6 +61,7 @@ const CssCodeOrder = styled.div`
 `;
 ```
 
+
 ### Media query
 Tumblbug's desktop breakpoint is `1080px`. Build mobile view first, and then consider desktop environment using `min-width` in styles. Here's quick example.
 
@@ -75,6 +78,8 @@ const Box = styled.div`
 `;
 ```
 
+
+
 ## Common Components
 If a component would be used over and over, create common component in `components` > `styled` folder. Then, import the component applying props on working page.
 ```javascript
@@ -89,11 +94,15 @@ export default () => (
 );
 ```
 
+
+
 ## Code Style
-We are currently using [JsPrettier](https://packagecontrol.io/packages/JsPrettier). Install Prettier globally using `yarn` and apply to your text editor. Make sure you apply to the code before you commit changes.
+We are currently using [JsPrettier](https://packagecontrol.io/packages/JsPrettier). Install prettier globally using `yarn` and apply to your text editor. Make sure you apply to the code before you commit changes.
 ```javascript
 yarn global add prettier
 ```
+
+
 
 ## Used Page
 Throughout all tumblbug site, the pages using styled-components are below (2017.06).
