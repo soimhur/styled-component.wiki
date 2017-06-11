@@ -2,6 +2,7 @@ Tumblbug's front-end engineers and designers are recently templating components 
 
 ## Why Styled Components?
 This will seem counter-intuitive for both of designers and engineers, since you are no longer styling components based on their class or HTML element. Instead, you can define styled components that possesses their own encapsulated styles, which means we are **getting rid of CSS classes as an intermediary step** between the component and its styles. This helps handle the CSS complexity.<br />
+
 Also, with no-classes philosophy, you're **using of props over classes** when it comes to customizing the behavior of a component. This helps you clean up the React components by keeping all CSS and HTML-driven implementation details.
 
 
